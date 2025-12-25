@@ -1,0 +1,14 @@
+{
+  "name": "amongthem",
+  "version": "1.0.0",
+  "description": "Lightweight browser-hosted social deduction prototype.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No automated tests yet\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

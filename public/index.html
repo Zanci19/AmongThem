@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AmongThem</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div id="status">
+        <h1>AmongThem</h1>
+        <div class="row">
+          <label>Player:</label>
+          <span id="playerName">-</span>
+        </div>
+        <div class="row">
+          <label>Role:</label>
+          <span id="role">-</span>
+        </div>
+        <div class="row">
+          <label>Phase:</label>
+          <span id="phase">Lobby</span>
+        </div>
+        <div class="row">
+          <label>Task Progress:</label>
+          <div class="progress">
+            <div id="taskProgress"></div>
+          </div>
+        </div>
+        <div id="controls">
+          <input id="nameInput" maxlength="18" placeholder="Crewmate name" />
+          <button id="joinBtn">Join</button>
+          <button id="startBtn">Start (host)</button>
+          <button id="resetBtn">Reset (host)</button>
+        </div>
+        <div id="notification"></div>
+        <div id="playerList"></div>
+      </div>
+      <div id="tasks">
+        <h3>Tasks</h3>
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+    <canvas id="game"></canvas>
+
+    <div id="taskModal" class="hidden">
+      <div class="modal">
+        <h2 id="taskTitle"></h2>
+        <div id="taskContent"></div>
+        <button id="finishTask">Complete</button>
+      </div>
+    </div>
+
+    <script src="/client.js"></script>
+  </body>
+</html>
